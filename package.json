@@ -14,7 +14,7 @@
     "react-responsive": "8.0.1",
     "react-scripts": "3.0.1",
     "react-select": "3.0.8",
-    "uuid": "3.3.3"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "typescript": "3.3.3"
